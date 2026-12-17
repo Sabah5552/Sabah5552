@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sabah 👋
 
-<!--
-**Sabah5552/Sabah5552** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Data Science** · BSc (Hons) Computer Science, specialising in Artificial Intelligence, Taylor's University × UWE Bristol (dual award)
 
-Here are some ideas to get you started:
+I use machine learning to understand real-world problems in **Bangladesh**, from air pollution and public health to road safety. I'm especially interested in multimodal deep learning, computer vision and AI systems that people can actually use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**Bangladesh Air Pollution**](https://github.com/Sabah5552/Bangladesh_Air_Pollution) | Clustered all 64 districts into pollution profiles; K-Means and Agglomerative agreed on 64/64 districts (silhouette 0.577) | scikit-learn, PCA |
+| **TrueScan** (Bachelor thesis) | Multimodal deception detection fusing video, voice and language through cross-attention (~78% accuracy) | PyTorch, BERT, ResNet, FastAPI |
+| **Agentic AI food-ordering assistant** (research internship) | Telegram agent that handles ordering, costing, location and payment end to end | Python, Hugging Face, Railway |
+| **Road damage detection** (in progress) | YOLO-based pothole detection for Bangladeshi road conditions | YOLO, PyTorch, OpenCV |
+
+## 🛠️ Tech
+
+- **ML & AI:** PyTorch · TensorFlow · Keras · scikit-learn · Hugging Face Transformers
+- **Data:** Python · pandas · NumPy · Matplotlib
+- **Engineering:** FastAPI · Flask · Docker · Git
+- **Design:** UI/UX · Adobe Photoshop, Illustrator, InDesign
+
+## 🌍 About me
+
+- Studied across **Bangladesh, China and Malaysia**
+- Speak English, Bengali and Chinese
+- Led UI/UX design on my thesis team, because I care about AI that people can actually use
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/sabah-azrin-karim-387bb4215)
