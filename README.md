@@ -12,7 +12,7 @@ I use machine learning to understand real-world problems in **Bangladesh**, from
 | [**Lie Detector AI**](https://github.com/Sabah5552/Lie_Detector_AI) · [live demo](https://sabah5552.github.io/Lie_Detector_AI/) | Bachelor thesis: team-built multimodal (video, voice, text) lie detection. I designed the UI/UX and co-designed the testing, then rebuilt it as a working app with my own explainable text model (88.8% on unseen hotels) | UI/UX, NLP, scikit-learn, JavaScript |
 | [**Bangladesh Air Pollution**](https://github.com/Sabah5552/Bangladesh_Air_Pollution) | Clustered all 64 districts into pollution profiles; K-Means and Agglomerative agreed on 64/64 districts (silhouette 0.577) | scikit-learn, PCA |
 | [**Heart Disease Prediction**](https://github.com/Sabah5552/Heart_Disease_Prediction) | Logistic Regression caught 93% of heart-disease patients (ROC-AUC 0.96) on the UCI Cleveland data | scikit-learn |
-| **Agentic AI food-ordering assistant** (research internship) | Telegram agent that handles ordering, costing, location and payment end to end | Python, Hugging Face, Railway |
+| [**AI food-ordering assistant**](https://github.com/Sabah5552/Telegram-customer-service-bot) · [landing page](https://sabahkarim345.wixsite.com/clicklaunch) | Research internship: Telegram agent that takes an order end to end, with map-checked addresses, real-distance fees and an AI check of payment receipts | Python, Hugging Face, OpenStreetMap, Railway |
 | **Road damage detection** (in progress) | YOLO-based pothole detection for Bangladeshi road conditions | YOLO, PyTorch, OpenCV |
 
 ## 🛠️ Tech
