@@ -2,6 +2,8 @@
 
 **AI & Data Science** · BSc (Hons) Computer Science, specialising in Artificial Intelligence, Taylor's University × UWE Bristol (dual award)
 
+🌐 **Portfolio:** [sabahkarim.vercel.app](https://sabahkarim.vercel.app)
+
 I use machine learning to understand real-world problems in **Bangladesh**, from air pollution and public health to road safety. I'm especially interested in multimodal deep learning, computer vision and AI systems that people can actually use.
 
 ## 🔬 Projects
@@ -30,4 +32,4 @@ I use machine learning to understand real-world problems in **Bangladesh**, from
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/sabah-azrin-karim-387bb4215)
+[Portfolio](https://sabahkarim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sabah-azrin-karim-387bb4215)
